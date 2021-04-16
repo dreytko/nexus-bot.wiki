@@ -1,3 +1,4 @@
+# Welcome to the [nexus-bot](https://github.com/andretkachenko/nexus-bot) wiki!
 This is the main page of the wiki  
 Navigate to any interesting page using the Pages section at the right.  
 I'll do my best to keep the Wiki up-to-date and filled with the details.  
