@@ -1,4 +1,5 @@
 * [Existing commands](https://github.com/andretkachenko/nexus-bot/wiki/Existing-commands)
+	* [sudo help](https://github.com/andretkachenko/nexus-bot/wiki/sudo-help)
 	* [sudo write](https://github.com/andretkachenko/nexus-bot/wiki/sudo-write)
 	* [sudo ping](https://github.com/andretkachenko/nexus-bot/wiki/sudo-ping)
 	* [sudo preserve](https://github.com/andretkachenko/nexus-bot/wiki/sudo-preserve)
