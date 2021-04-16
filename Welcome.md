@@ -1,4 +1,3 @@
-# Welcome to the nexus-bot wiki!  
 This is the main page of the wiki  
 Navigate to any interesting page using the Pages section at the right.  
 I'll do my best to keep the Wiki up-to-date and filled with the details.  
@@ -7,7 +6,7 @@ Any help and is appreciated.
 Hope you enjoy using the bot!  
 Have a good day 💔
 
-# Nexus Bot  
+# Bot Description  
 Discord has separation into text and voice channels, with no option to make combined.  
 The purpose of this bot is to create text channel, which is visible only to those who are connected to the linked voice channel.  
 Each time the last user leaves the voice channel, all non-pinned messages in linked text channel will be deleted.  
