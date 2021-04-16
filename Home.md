@@ -1,9 +1,22 @@
 # Welcome to the nexus-bot wiki!  
-[![License](http://img.shields.io/:license-mit-blue.svg)](http://doge.mit-license.org)  [![Discord Bots](https://top.gg/api/widget/status/709876107213537351.svg?noavatar=true)](https://top.gg/bot/709876107213537351)  
 This is the main page of the wiki  
 Navigate to any interesting page using the Pages section at the right.  
 I'll do my best to keep the Wiki up-to-date and filled with the details.  
 In case you think there's something unclear or could benefit from more explanation - feel free to raise an issue with your description or just explain your idea there, maybe I will find it a good point and will expand on it.   
 Any help and is appreciated.  
 Hope you enjoy using the bot!  
-Have a good day 💔 
+Have a good day 💔
+
+# Nexus Bot  
+Discord has separation into text and voice channels, with no option to make combined.  
+The purpose of this bot is to create text channel, which is visible only to those who are connected to the linked voice channel.  
+Each time the last user leaves the voice channel, all non-pinned messages in linked text channel will be deleted.  
+
+## Want to use at your server?
+[![Invite bot to your server](https://i.imgur.com/MgQZMpT.jpg)](https://discord.com/oauth2/authorize?client_id=709876107213537351&permissions=268510224&scope=bot)
+
+## How to use
+You don't need to set up anything - once you join a voice channel (excluding inactive channel), a new category with the linked text channel will be created.  
+Each time user joins/leaves voice channel, he will get/lose rights to see the linked text channel.  
+Feel free to rename/move categories and text channels as you wish - it will not affect bot.
+When the last user leaves the voice channel, messages in the linked text channel will be deleted (excluding pinned messages).
