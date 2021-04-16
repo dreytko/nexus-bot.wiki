@@ -10,4 +10,4 @@ Examples:
 * `sudo ignore 1 717824008636334130` - request to start ignoring the Voice Channel with the ID `717824008636334130`  
 * `sudo ignore 0 717824008636334130` - request to remove the Voice Channel with the ID `717824008636334130` from Ignore List and handle it as usual  
 
-_**Requires user to have admin/owner rights or permissions to manage channels and roles.  **_
+_**Requires user to have admin/owner rights or permissions to manage channels and roles.**_  
