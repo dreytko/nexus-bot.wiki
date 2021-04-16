@@ -1,7 +1,7 @@
 Check `Pages` section on the right for more detailed explanation for each command
 
 ## Legend:
-- `{}` - 'replace with id', for example: `{channelId}` should be replaced with something like `717824008636334130`. Check How can I find User ID/Channel ID/Guild ID?.  
+- `{}` - 'replace with id', for example: `{channelId}` should be replaced with something like `717824008636334130`. [How can I find User ID/Channel ID/Guild ID?](https://github.com/andretkachenko/nexus-bot/wiki/How-can-I-find-User-ID-Channel-ID-Guild-ID%3F).  
 - `[]` - choose one option, for example: `[0/1]` means you need to type either `0` or `1`. Check the commands help page for the option descriptions.  
 - `@{}` - mention user/role, for example: `@Wumpus` `@Lumpus`.  
 
