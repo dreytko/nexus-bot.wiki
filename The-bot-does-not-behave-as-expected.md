@@ -3,8 +3,12 @@ That is:
 - **Manage Roles**
 - **Manage Channels**
 - **Read Messages**
+- **Send Messages**
 - **Manage Messages**
-- **Read Message History**  
+- **Embed Links**
+- **Attach Files**
+- **Read Message History**
+- **Mention @everyone, @here and All Roles**
 
 ## Might be a fluke?
 There's a chance that something went wrong during one exact event. 
