@@ -1,8 +1,8 @@
 ### `sudo ignore [0/1] {channelId}`  
-Start/stop ignoring voice channel when checking for linked text channel.  
-Used when there's no need for a linked Text Channel for the specific Voice Channel.  
-`1` means start ignoring, `0` - stop ignoring and handle the Voice Channel as usual.  
-Supports arguments chaining - you're allowed to use more than 1 `Voice Channel ID`.   
+Start/stop ignoring voice channel/category with voice channels when checking for linked text channel.  
+Used when there's no need for a linked text channel for the specific Voice Channel / Voice Channels inside a specific Category.  
+\`1\` means start ignoring, \`0\` - stop ignoring and handle the Voice Channel as usual.  
+Supports arguments chaining - you're allowed to use more than 1 Voice Channel ID / Category ID.  
 
 _If the channelId is invalid, the bot will post a warning in the chat._  
 
