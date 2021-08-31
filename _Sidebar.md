@@ -8,7 +8,6 @@
 	* [ignore](https://github.com/andretkachenko/nexus-bot/wiki/ignore)
 	* [map](https://github.com/andretkachenko/nexus-bot/wiki/map)
 * **FAQ**
-	* [How can I find User ID Channel ID Guild ID?](https://github.com/andretkachenko/nexus-bot/wiki/How-can-I-find-User-ID-Channel-ID-Guild-ID%3F)
 	* [The bot does not behave as expected](https://github.com/andretkachenko/nexus-bot/wiki/The-bot-does-not-behave-as-expected)
 * [Known issues](https://github.com/andretkachenko/nexus-bot/wiki/Known-issues)
 * [Environment setup](https://github.com/andretkachenko/nexus-bot/wiki/Environment-setup)
