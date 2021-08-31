@@ -1,5 +1,3 @@
-### `preserve`
-
 Enable/disable clearance of the Text Channel after the last User has left the associated Voice Channel.   
 
 _The pinned messages will remain in all Nexus-handled Text Channels with both options._  
