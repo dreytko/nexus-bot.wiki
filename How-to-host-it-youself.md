@@ -1,4 +1,3 @@
-# How to host the bot
 As of July 6th, 2024, my Discord bot will lose its verification. To renew it, Discord demands some sensitive information about my identity. With the recent news about Discord appearing on the Internet, I don't feel like sharing such information with them. 
 As such, my bots will turn unverified, thus unable to be used by more than 100 servers. The Discord team doesn't provide a clear explanation of what will happen to the bots which have lost the verification badge. But from what I've gathered, those who already added the bot will be able to keep it, but you won't be able to add the bot to the new servers.  
 It remains to be seen if this assumption is correct, or if the process has changed. The bot might go dark completely.  
