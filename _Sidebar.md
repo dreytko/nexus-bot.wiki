@@ -10,7 +10,6 @@
 	* [announce](https://github.com/andretkachenko/nexus-bot/wiki/announce)
 * **FAQ**
 	* [The bot does not behave as expected](https://github.com/andretkachenko/nexus-bot/wiki/The-bot-does-not-behave-as-expected)
-	* [Can't add bot to my server](https://github.com/andretkachenko/nexus-bot/wiki/Can't-add-bot-to-my-server)
 * [Known issues](https://github.com/andretkachenko/nexus-bot/wiki/Known-issues)
 * [How to host the bot](https://github.com/andretkachenko/nexus-bot/wiki/How-to-host-it-youself)
 * [Environment setup](https://github.com/andretkachenko/nexus-bot/wiki/Environment-setup)
